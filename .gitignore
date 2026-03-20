@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+enriched_products.json
+sample_data/
+*.egg-info/
+.DS_Store

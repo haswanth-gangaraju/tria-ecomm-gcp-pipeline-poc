@@ -1,0 +1,2 @@
+google-generativeai>=0.4.0
+apache-beam[gcp]>=2.54.0
